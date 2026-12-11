@@ -62,7 +62,7 @@ The project follows Medallion Architecture:
 
 Save your architecture image as `Architecture.png` in `01_Project_Documentation`.
 
-![Microsoft Fabric E-commerce Sales Analytics Architecture](01_Project_Documentation/Architecture.png)
+![Microsoft Fabric Project Architecture](01_Project_Documentation/Architecture.png)
 
 ## Gold Layer and Data Model
 
@@ -119,7 +119,19 @@ Save screenshots of your actual report in `03_Dashboard_Screenshots` using these
 To display a screenshot in this README, use:
 
 ```markdown
+## Power BI Dashboard Screenshots
+
+### 1. Executive Summary
 ![Executive Summary](03_Dashboard_Screenshots/01_Executive_Summary.png)
+
+### 2. Product Analysis
+![Product Analysis](03_Dashboard_Screenshots/02_Product_Analysis.png)
+
+### 3. Regional Analysis
+![Regional Analysis](03_Dashboard_Screenshots/03_Regional_Analysis.png)
+
+### 4. Customer and Delivery Analysis
+![Customer and Delivery Analysis](03_Dashboard_Screenshots/04_Customer_Delivery_Analysis.png)
 ```
 
 ## Data Validation
