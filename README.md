@@ -118,21 +118,10 @@ Save screenshots of your actual report in `03_Dashboard_Screenshots` using these
 
 To display a screenshot in this README, use:
 
-```markdown
-## Power BI Dashboard Screenshots
-
-### 1. Executive Summary
 ![Executive Summary](03_Dashboard_Screenshots/Page_1_Executive_Summary.png)
-
-### 2. Product Analysis
 ![Product Analysis](03_Dashboard_Screenshots/Page_2_Product_Analysis.png)
-
-### 3. Regional Analysis
 ![Regional Analysis](03_Dashboard_Screenshots/Page_3_Regional_Analysis.png)
-
-### 4. Customer and Delivery Analysis
 ![Customer and Delivery Analysis](03_Dashboard_Screenshots/Page_4_Customer_Delivery_Analysis_Selected.png)
-```
 
 ## Data Validation
 
