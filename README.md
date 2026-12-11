@@ -122,7 +122,7 @@ To display a screenshot in this README, use:
 ## Power BI Dashboard Screenshots
 
 ### 1. Executive Summary
-![Executive Summary](./03_Dashboard_Screenshots/01_Executive_Summary.png)
+![Executive Summary](./03_Dashboard_Screenshots/Page _1_Executive_Summary.png)
 
 ### 2. Product Analysis
 ![Product Analysis](./03_Dashboard_Screenshots/02_Product_Analysis.png)
