@@ -122,16 +122,16 @@ To display a screenshot in this README, use:
 ## Power BI Dashboard Screenshots
 
 ### 1. Executive Summary
-![Executive Summary](03_Dashboard_Screenshots/01_Executive_Summary.png)
+![Executive Summary](./03_Dashboard_Screenshots/01_Executive_Summary.png)
 
 ### 2. Product Analysis
-![Product Analysis](03_Dashboard_Screenshots/02_Product_Analysis.png)
+![Product Analysis](./03_Dashboard_Screenshots/02_Product_Analysis.png)
 
 ### 3. Regional Analysis
-![Regional Analysis](03_Dashboard_Screenshots/03_Regional_Analysis.png)
+![Regional Analysis](./03_Dashboard_Screenshots/03_Regional_Analysis.png)
 
 ### 4. Customer and Delivery Analysis
-![Customer and Delivery Analysis](03_Dashboard_Screenshots/04_Customer_Delivery_Analysis.png)
+![Customer and Delivery Analysis](./03_Dashboard_Screenshots/04_Customer_Delivery_Analysis.png)
 ```
 
 ## Data Validation
