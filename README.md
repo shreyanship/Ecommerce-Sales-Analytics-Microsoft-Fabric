@@ -62,7 +62,7 @@ The project follows Medallion Architecture:
 
 Save your architecture image as `Architecture.png` in `01_Project_Documentation`.
 
-![Microsoft Fabric Project Architecture](01_Project_Documentation/Architecture.png)
+![Microsoft Fabric Project Architecture](01_Project_Documentation/Architecture Diagram.png)
 
 ## Gold Layer and Data Model
 
